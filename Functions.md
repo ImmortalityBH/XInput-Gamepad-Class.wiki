@@ -1,4 +1,4 @@
-**PUBLIC FUNCTION**
+**PUBLIC FUNCTIONS**      
 **UINT getControllerID()**
 This function return the ID of the current instance of the gamepad ranging 0-3.
 
