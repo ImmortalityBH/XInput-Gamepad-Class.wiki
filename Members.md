@@ -1,1 +1,1 @@
-enter text here
+Public members consist entirely of floats for the axes: leftStickX, leftStickY, rightStickX, rightStickY, leftTrigger, and rightTrigger.
