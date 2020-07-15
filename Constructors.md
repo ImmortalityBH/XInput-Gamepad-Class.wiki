@@ -1,1 +1,1 @@
-enter text ehre
+The first constructor is "Gamepad(UINT id)" that takes the ID of a connected controller ranging from 0-3. The second constructor "Gamepad(UINT id, float deadzoneX, float deadzoneY)" takes the same controller id, but a custom X and Y deadzone for the left and right joysticks.
